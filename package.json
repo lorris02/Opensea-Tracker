@@ -1,0 +1,17 @@
+{
+  "name": "opensea-mint-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/tracker.js",
+    "daily": "node src/tracker.js --daily",
+    "once": "node src/tracker.js --once",
+    "telegram": "node src/tracker.js --telegram-bot",
+    "watch": "node src/tracker.js --watch",
+    "check": "node --check src/tracker.js && node --check src/opensea.js && node --check src/notifiers.js && node --check src/telegramBot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
