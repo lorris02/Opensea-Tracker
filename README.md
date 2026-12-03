@@ -1,6 +1,12 @@
 # OpenSea Mint Tracker
 
-Tracks live and upcoming OpenSea Drops and emits the collection name, network, and OpenSea link.
+Good NFT mints sell out fast, and checking OpenSea all day isn't realistic. This tracker watches OpenSea Drops for live and upcoming mints and sends you the collection name, network and link on Telegram, Discord or any webhook.
+
+## Setup
+
+```bash
+npm install
+```
 
 ## Run
 
@@ -75,3 +81,11 @@ Then message your bot:
 /status
 /help
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+---
+
+[GitHub](https://github.com/lorris02) • [Portfolio](https://jonathanilori.com/) • [Email](mailto:ilorijonathan947@gmail.com)
